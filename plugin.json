@@ -1,0 +1,20 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "hyper3d",
+  "displayName": "Hyper3D Rodin",
+  "version": "0.1.0",
+  "description": "Create 3D models from text or images with Hyper3D Rodin. Build low-poly meshes, split models into parts, and rig characters for animation.",
+  "logo": "assets/logo.png",
+  "author": {
+    "name": "Deemos",
+    "url": "https://hyper3d.ai"
+  },
+  "homepage": "https://docs.hyper3d.ai/en/get-started/use-mcp",
+  "license": "MIT",
+  "keywords": ["hyper3d", "rodin", "3d-modeling", "image-to-3d", "low-poly", "rigging"],
+  "suggestedPrompts": [
+    "List the animation preset categories available in Hyper3D.",
+    "Plan a GLB model of a ceramic teapot in Hyper3D. Show me the credit cost and wait for approval.",
+    "Help me split a model into parts with Hyper3D BANG. Ask me for the model first."
+  ]
+}
